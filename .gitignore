@@ -1,0 +1,33 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+
+# ===== Virtual environment =====
+venv/
+.env/
+
+# ===== Data (raw & processed) =====
+data/raw/
+data/processed/
+
+# ===== Results (models, large outputs) =====
+results/
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
+
+# ===== OS files =====
+.DS_Store
+Thumbs.db
+
+# ===== Editor configs =====
+.vscode/
+.idea/
+
+# ===== Logs =====
+*.log
