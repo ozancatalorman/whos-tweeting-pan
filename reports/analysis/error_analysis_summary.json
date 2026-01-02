@@ -1,0 +1,25 @@
+{
+  "task": "gender",
+  "use_hashtags": true,
+  "macro_f1_overall": 0.7709648259254884,
+  "confusion_matrix_labels": [
+    "female",
+    "male"
+  ],
+  "confusion_matrix": [
+    [
+      4398,
+      1302
+    ],
+    [
+      1309,
+      4391
+    ]
+  ],
+  "saved": {
+    "confusion_matrix_fig": "/Users/ozan.catalorman.reef/Desktop/whos-tweeting-pan/reports/figures/confusion_matrix.png",
+    "classification_report_json": "/Users/ozan.catalorman.reef/Desktop/whos-tweeting-pan/reports/analysis/classification_report.json",
+    "per_language_f1_csv": "/Users/ozan.catalorman.reef/Desktop/whos-tweeting-pan/reports/analysis/per_language_f1.csv",
+    "misclassified_top50_csv": "/Users/ozan.catalorman.reef/Desktop/whos-tweeting-pan/reports/analysis/misclassified_examples_top50.csv"
+  }
+}
